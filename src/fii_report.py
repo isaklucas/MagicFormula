@@ -13,6 +13,7 @@ from datetime import datetime
 import sys
 sys.path.insert(0, str(Path(__file__).parent))
 from navbar import get_navbar
+from html_safe import esc, js_json, js_attr
 
 
 def _fmt(val, decimals: int = 2, suffix: str = "") -> str:
@@ -121,7 +122,7 @@ def _ia_section(analysis: dict | None) -> str:
     alertas_html = ""
     if alertas:
         items = "".join(
-            f'<li style="margin-bottom:1px">{a}</li>' for a in alertas[:3]
+            f'<li style="margin-bottom:1px">{esc(a)}</li>' for a in alertas[:3]
         )
         alertas_html = (
             f'<ul style="font-size:.68rem;color:#d29922;margin:4px 0 2px 14px;'
@@ -131,7 +132,7 @@ def _ia_section(analysis: dict | None) -> str:
     pontos_html = ""
     if pontos:
         items = "".join(
-            f'<li style="margin-bottom:1px">{p}</li>' for p in pontos[:2]
+            f'<li style="margin-bottom:1px">{esc(p)}</li>' for p in pontos[:2]
         )
         pontos_html = (
             f'<ul style="font-size:.68rem;color:#3fb950;margin:2px 0 0 14px;'
@@ -142,12 +143,12 @@ def _ia_section(analysis: dict | None) -> str:
     <div class="mt-2 pt-2" style="border-top:1px solid #21262d">
       <div class="d-flex align-items-center gap-2 mb-1 flex-wrap">
         <span style="font-size:.58rem;color:#8b949e;text-transform:uppercase;letter-spacing:.6px">Análise IA</span>
-        <span class="badge" style="background:{rc_bg};color:{rc};border:1px solid {rc_bd};font-size:.65rem">{rec}</span>
-        <span class="badge" style="background:{rk}22;color:{rk};border:1px solid {rk}44;font-size:.65rem">Risco {risco}</span>
+        <span class="badge" style="background:{rc_bg};color:{rc};border:1px solid {rc_bd};font-size:.65rem">{esc(rec)}</span>
+        <span class="badge" style="background:{rk}22;color:{rk};border:1px solid {rk}44;font-size:.65rem">Risco {esc(risco)}</span>
         <span style="font-size:.9rem;margin-left:auto;color:#e6edf3;font-weight:600">{score}/10</span>
       </div>
-      <div style="font-size:.76rem;color:#c9d1d9;line-height:1.45;margin-bottom:3px">{hip}</div>
-      <div style="font-size:.72rem;color:#8b949e;line-height:1.4">{motivo}</div>
+      <div style="font-size:.76rem;color:#c9d1d9;line-height:1.45;margin-bottom:3px">{esc(hip)}</div>
+      <div style="font-size:.72rem;color:#8b949e;line-height:1.4">{esc(motivo)}</div>
       {alertas_html}{pontos_html}
     </div>"""
 
@@ -208,7 +209,7 @@ def _build_card(r: dict, analysis: dict | None = None) -> str:
           <span class="badge rounded-pill" style="background:{border_color}22;color:{border_color};border:1px solid {border_color}44">#{posicao}</span>
           <span class="fw-bold" style="font-size:1.1rem;color:{border_color}">{ticker}</span>
           {_badge_tipo(tipo)}
-          <span class="text-muted ms-auto" style="font-size:.7rem">{seg}</span>
+          <span class="text-muted ms-auto" style="font-size:.7rem">{esc(seg)}</span>
         </div>
         <div class="card-body pb-2">
           <div class="row g-2 mb-3">{metrics_html}</div>
@@ -256,7 +257,7 @@ def _table_row(r: dict) -> str:
       <td class="text-center fw-bold text-secondary">{posicao}</td>
       <td class="fw-bold" style="color:{border_color}">{ticker}</td>
       <td class="text-center"><span style="font-size:.75rem;color:{border_color}">{tipo}</span></td>
-      <td class="text-secondary" style="font-size:.8rem">{seg}</td>
+      <td class="text-secondary" style="font-size:.8rem">{esc(seg)}</td>
       <td class="text-center fw-semibold" style="color:{_color_pvp(pvp)}">{_fmt(pvp, 3)}</td>
       <td class="text-center" style="color:{_color_dy(dy_bruto)}">{_fmt(dy_bruto)}%</td>
       <td class="text-center fw-bold" style="color:{_color_dy(dy_limpo)}">{_fmt(dy_limpo)}%</td>
@@ -290,12 +291,12 @@ def _build_removidos_section_fii(removidos: list[dict]) -> str:
     )
 
     rows_html = "".join(
-        f'<tr data-etapa="{r["etapa"]}">'
-        f'<td class="fw-bold" style="color:#e6edf3;font-size:.82rem">{r["ticker"]}</td>'
+        f'<tr data-etapa="{esc(r["etapa"])}">'
+        f'<td class="fw-bold" style="color:#e6edf3;font-size:.82rem">{esc(r["ticker"])}</td>'
         f'<td><span class="badge" style="background:{badge_colors.get(r["etapa"],"#444")}22;'
         f'color:{badge_colors.get(r["etapa"],"#aaa")};border:1px solid {badge_colors.get(r["etapa"],"#444")}55;'
-        f'font-size:.65rem">{r["etapa"]}</span></td>'
-        f'<td class="text-secondary" style="font-size:.78rem">{r["motivo"]}</td>'
+        f'font-size:.65rem">{esc(r["etapa"])}</span></td>'
+        f'<td class="text-secondary" style="font-size:.78rem">{esc(r["motivo"])}</td>'
         f'</tr>'
         for r in removidos
     )
@@ -392,7 +393,7 @@ def _top_comprar_section(top10: list[dict], analyses: dict) -> str:
         motivo = a.get("motivo", "")
         tipo_color = "#58a6ff" if tipo == "FII" else "#bc8cff"
         motivo_html = (
-            f'<div style="font-size:.78rem;color:#8b949e;margin-top:.2rem">{motivo}</div>'
+            f'<div style="font-size:.78rem;color:#8b949e;margin-top:.2rem">{esc(motivo)}</div>'
             if motivo else ""
         )
         items_html += f"""
@@ -462,11 +463,11 @@ def generate_html(
         )
 
     # JS data
-    tickers_js  = json.dumps([r["TICKER"] for r in top10])
-    dy_limpo_js = json.dumps([r.get("dy_info", {}).get("dy_limpo_12m", 0) for r in top10])
-    dy_bruto_js = json.dumps([r.get("dy_info", {}).get("dy_bruto_12m", 0) for r in top10])
-    pvp_js      = json.dumps([round(float(r.get("PVP") or 0), 3) for r in top10])
-    tipo_colors_js = json.dumps([
+    tickers_js  = js_json([r["TICKER"] for r in top10])
+    dy_limpo_js = js_json([r.get("dy_info", {}).get("dy_limpo_12m", 0) for r in top10])
+    dy_bruto_js = js_json([r.get("dy_info", {}).get("dy_bruto_12m", 0) for r in top10])
+    pvp_js      = js_json([round(float(r.get("PVP") or 0), 3) for r in top10])
+    tipo_colors_js = js_json([
         "#58a6ff" if r.get("TIPO") == "FII" else "#bc8cff"
         for r in top10
     ])
@@ -477,9 +478,9 @@ def generate_html(
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>FII / FIAgro — Screener DY Limpo</title>
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.js" integrity="sha384-FcQlsUOd0TJjROrBxhJdUhXTUgNJQxTMcxZe6nHbaEfFL1zjQ+bq/uRoBQxb0KMo" crossorigin="anonymous"></script>
 <style>
   [data-bs-theme=dark] {{
     --bs-body-bg: #0d1117;

@@ -9,6 +9,7 @@ from pathlib import Path
 from datetime import datetime
 
 from navbar import get_navbar
+from html_safe import esc, js_json, js_attr
 
 
 def _fetch_cdi_monthly(start_ym: str, end_ym: str) -> dict:
@@ -233,10 +234,10 @@ def generate_backtest_fii_html(data: dict, output_path: str):
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Backtest FII — DY Limpo vs IFIX</title>
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.js" integrity="sha384-FcQlsUOd0TJjROrBxhJdUhXTUgNJQxTMcxZe6nHbaEfFL1zjQ+bq/uRoBQxb0KMo" crossorigin="anonymous"></script>
 <style>
   [data-bs-theme=dark] {{
     --bs-body-bg: #0d1117;
@@ -476,12 +477,12 @@ document.querySelectorAll('nav a').forEach(a => {{
 <footer>Backtest FII DY Limpo · {now} · Não é recomendação de investimento · Survivorship bias presente</footer>
 
 <script>
-const labels = {json.dumps(labels)};
-const fiiValues = {json.dumps(fii_values)};
-const ifixValues = {json.dumps(ifix_values)};
-const cdiValues = {json.dumps(cdi_values)};
-const monthlyRets = {json.dumps(monthly_rets)};
-const barColors = {json.dumps(bar_colors)};
+const labels = {js_json(labels)};
+const fiiValues = {js_json(fii_values)};
+const ifixValues = {js_json(ifix_values)};
+const cdiValues = {js_json(cdi_values)};
+const monthlyRets = {js_json(monthly_rets)};
+const barColors = {js_json(bar_colors)};
 
 new Chart(document.getElementById('chartEquity'), {{
   type: 'line',
@@ -547,8 +548,8 @@ new Chart(document.getElementById('chartMonthly'), {{
   }}
 }});
 
-const dyMedioVals = {json.dumps(dy_medio_vals)};
-const ifixDyVals  = {json.dumps(ifix_dy_vals)};
+const dyMedioVals = {js_json(dy_medio_vals)};
+const ifixDyVals  = {js_json(ifix_dy_vals)};
 if (document.getElementById('chartDY')) {{
   new Chart(document.getElementById('chartDY'), {{
     type: 'line',

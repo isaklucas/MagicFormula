@@ -16,6 +16,7 @@ from report import (
 )
 from navbar import get_navbar
 from report_us import _fmt_usd
+from html_safe import esc, js_json, js_attr
 
 
 def _build_card_sc(c, ag, rank, group):
@@ -70,7 +71,7 @@ def _build_card_sc(c, ag, rank, group):
         <div class="card-header d-flex align-items-center gap-2 py-2" style="background:#0d1117;border-bottom:1px solid #30363d">
           <span class="badge rounded-pill" style="background:{border_color}22;color:{border_color};border:1px solid {border_color}44">#{rank}</span>
           <span class="fw-bold" style="font-size:1.1rem;color:#fb923c">{ticker}</span>
-          <span class="text-muted ms-auto" style="font-size:.7rem">{setor[:18]} · MF #{pos}</span>
+          <span class="text-muted ms-auto" style="font-size:.7rem">{esc(setor[:18])} · MF #{pos}</span>
         </div>
         <div class="card-body pb-2">
           <div class="row g-2 mb-3">{metrics_html}</div>
@@ -82,7 +83,7 @@ def _build_card_sc(c, ag, rank, group):
           <div class="rounded-2 p-2" style="background:{motivo_bg};border:1px solid {motivo_border};font-size:.78rem">
             <span style="color:{border_color}">{motivo_icon}</span>
             <span class="text-muted fw-semibold"> {motivo_label}: </span>
-            <span style="color:#e6edf3">{motivo_text}</span>
+            <span style="color:#e6edf3">{esc(motivo_text)}</span>
           </div>
         </div>
       </div>
@@ -116,7 +117,7 @@ def _table_row_sc(c, ag, rank, group):
         <a href="https://finance.yahoo.com/quote/{ticker}" target="_blank" rel="noopener"
            class="fw-bold text-decoration-none" style="color:#fb923c">{ticker}</a>
       </td>
-      <td class="text-center text-muted" style="font-size:.78rem">{setor[:14]}</td>
+      <td class="text-center text-muted" style="font-size:.78rem">{esc(setor[:14])}</td>
       <td class="text-center fw-semibold" style="color:{_color_ev(ev)}">{_fmt(ev)}x</td>
       <td class="text-center fw-semibold" style="color:{_color_roic(roic)}">{_fmt(roic)}%</td>
       <td class="text-center text-secondary">{_fmt(score,0)}</td>
@@ -129,7 +130,7 @@ def _table_row_sc(c, ag, rank, group):
       <td class="text-center text-secondary">{_fmt(cagr_r)}%</td>
       <td class="text-center text-secondary">{_fmt(cagr_l)}%</td>
       <td class="text-center text-secondary" style="font-size:.8rem">{_fmt_usd(vm)}</td>
-      <td style="font-size:.72rem;color:#8b949e;max-width:160px">{motivo_short}</td>
+      <td style="font-size:.72rem;color:#8b949e;max-width:160px">{esc(motivo_short)}</td>
     </tr>"""
 
 
@@ -196,7 +197,7 @@ def generate_html_sc(data: dict, analyses: dict, output_path: str, top_n: int = 
             "score_ia": ag.get("score_compra", ""), "motivo": ag.get("motivo") or "",
             "moeda": "USD",
         }
-    ticker_data_js = json.dumps(ticker_data, ensure_ascii=False)
+    ticker_data_js = js_json(ticker_data, ensure_ascii=False)
 
     html = f"""<!DOCTYPE html>
 <html lang="pt-BR" data-bs-theme="dark">
@@ -204,10 +205,10 @@ def generate_html_sc(data: dict, analyses: dict, output_path: str, top_n: int = 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Magic Formula Small Cap US</title>
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.js" integrity="sha384-FcQlsUOd0TJjROrBxhJdUhXTUgNJQxTMcxZe6nHbaEfFL1zjQ+bq/uRoBQxb0KMo" crossorigin="anonymous"></script>
 <style>
   [data-bs-theme=dark] {{ --bs-body-bg: #0d1117; --bs-body-color: #e6edf3; --bs-card-bg: #161b22; --bs-border-color: #30363d; }}
   body {{ font-family: -apple-system, 'Segoe UI', system-ui, sans-serif; }}
@@ -347,7 +348,7 @@ const palette = ['#f97316','#fb923c','#fdba74','#fed7aa','#ea580c',
 
 new Chart(document.getElementById('chartRoic'), {{
   type: 'bar',
-  data: {{ labels: {json.dumps(tickers_js)}, datasets: [{{ label: 'ROIC (%)', data: {json.dumps(roics_js)}, backgroundColor: palette, borderRadius: 6 }}] }},
+  data: {{ labels: {js_json(tickers_js)}, datasets: [{{ label: 'ROIC (%)', data: {js_json(roics_js)}, backgroundColor: palette, borderRadius: 6 }}] }},
   options: {{
     responsive: true,
     plugins: {{ legend: {{ display: false }}, tooltip: {{ callbacks: {{ label: c => ` ${{c.parsed.y.toFixed(1)}}%` }} }} }},
@@ -357,7 +358,7 @@ new Chart(document.getElementById('chartRoic'), {{
 
 new Chart(document.getElementById('chartScatter'), {{
   type: 'scatter',
-  data: {{ datasets: [{{ data: {json.dumps(all_tickers)}.map((t,i) => ({{ x: {json.dumps(all_evs)}[i], y: {json.dumps(all_roics)}[i], label: t }})), backgroundColor: {json.dumps(all_colors)}, pointRadius: 8, pointHoverRadius: 11 }}] }},
+  data: {{ datasets: [{{ data: {js_json(all_tickers)}.map((t,i) => ({{ x: {js_json(all_evs)}[i], y: {js_json(all_roics)}[i], label: t }})), backgroundColor: {js_json(all_colors)}, pointRadius: 8, pointHoverRadius: 11 }}] }},
   options: {{
     responsive: true,
     plugins: {{ legend: {{ display: false }}, tooltip: {{ callbacks: {{ label: c => `${{c.raw.label}} · EV/EBIT ${{c.raw.x}} · ROIC ${{c.raw.y}}%` }} }} }},

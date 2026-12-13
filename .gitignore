@@ -23,6 +23,13 @@ to-do/
 # Dados sensíveis / locais
 .env
 .env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+secrets*.json
+*token*.txt
 
 # Claude Code local
 .claude/settings.local.json
