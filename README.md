@@ -141,3 +141,12 @@ MagicFormula/
 
 - [Guia de uso e interpretação](docs/NEGOCIO.md)
 - [Documentação técnica](docs/TECNICO.md)
+
+## Segurança
+
+Este repositório é público e os relatórios em `docs/` vão para o GitHub Pages.
+
+- **Credenciais só por variável de ambiente.** Veja `.env.example` (`SI_COOKIE`, `ANTHROPIC_API_KEY`). O `.env` está no `.gitignore`. Nunca coloque token em `git remote set-url`, em comandos de `.claude/commands/` ou no texto de uma rotina agendada.
+- **Carteira pessoal nunca entra no git.** Exports do Status Invest ficam em `data/carteira*` (ignorado) ou fora do repositório, e o `carteira.html` nunca vai para `docs/`.
+- **HTML seguro.** Texto raspado ou gerado por IA passa por `src/html_safe.py` (`esc`, `js_json`, `js_attr`) antes de entrar nos relatórios, e os scripts de CDN usam SRI (`integrity`).
+- **Verificação automática.** O workflow `Verificar segredos` falha se um commit trouxer padrão de token ou arquivo de carteira.
