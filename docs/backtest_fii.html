@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Backtest FII — DY Limpo vs IFIX</title>
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.js" integrity="sha384-FcQlsUOd0TJjROrBxhJdUhXTUgNJQxTMcxZe6nHbaEfFL1zjQ+bq/uRoBQxb0KMo" crossorigin="anonymous"></script>
 <style>
   [data-bs-theme=dark] {
     --bs-body-bg: #0d1117;
@@ -94,7 +94,7 @@ document.querySelectorAll('nav a').forEach(a => {
   <div class="container-fluid px-3 px-md-4">
     <h1>Backtest <em>FII</em> — DY Limpo vs IFIX</h1>
     <p class="mb-3" style="color:#bae6fd;font-size:.85rem">
-      TOP 10 por DY Limpo · Período: 2023-01-31 ate 2026-12-08 · 42 meses · Gerado em 08/12/2026 00:10
+      TOP 10 por DY Limpo · Período: 2023-01-31 ate 2026-12-15 · 42 meses · Gerado em 15/12/2026 08:07
     </p>
 
     <div class="warn-box mb-3">
@@ -105,7 +105,7 @@ document.querySelectorAll('nav a').forEach(a => {
 
     <div class="d-flex flex-wrap gap-2">
       <div class="kpi-pill">
-        <div class="val" style="color:#38bdf8">+34.5%</div>
+        <div class="val" style="color:#38bdf8">+31.1%</div>
         <div class="lbl">FII DY Limpo</div>
       </div>
       <div class="kpi-pill">
@@ -117,19 +117,19 @@ document.querySelectorAll('nav a').forEach(a => {
         <div class="lbl">CDI</div>
       </div>
       <div class="kpi-pill">
-        <div class="val" style="color:#ef4444">-0.1%</div>
+        <div class="val" style="color:#ef4444">-3.5%</div>
         <div class="lbl">Alpha vs IFIX</div>
       </div>
       <div class="kpi-pill">
-        <div class="val" style="color:#ef4444">-24.3%</div>
+        <div class="val" style="color:#ef4444">-27.7%</div>
         <div class="lbl">Alpha vs CDI</div>
       </div>
       <div class="kpi-pill">
-        <div class="val" style="color:#ef4444">-16.9%</div>
+        <div class="val" style="color:#ef4444">-19.0%</div>
         <div class="lbl">Max Drawdown</div>
       </div>
       <div class="kpi-pill">
-        <div class="val">22W/20L</div>
+        <div class="val">21W/20L</div>
         <div class="lbl">Positivo/Negativo</div>
       </div>
     </div>
@@ -160,37 +160,37 @@ document.querySelectorAll('nav a').forEach(a => {
         <div class="row g-2">
           <div class="col-6 col-sm-4">
             <div class="kpi-box">
-              <div class="kval" style="color:#38bdf8">+34.5%</div>
+              <div class="kval" style="color:#38bdf8">+31.1%</div>
               <div class="klbl">Retorno Total</div>
             </div>
           </div>
           <div class="col-6 col-sm-4">
             <div class="kpi-box">
-              <div class="kval">+0.77%</div>
+              <div class="kval">+0.71%</div>
               <div class="klbl">Média Mensal</div>
             </div>
           </div>
           <div class="col-6 col-sm-4">
             <div class="kpi-box">
-              <div class="kval">3.48%</div>
+              <div class="kval">3.50%</div>
               <div class="klbl">Volatilidade/Mês</div>
             </div>
           </div>
           <div class="col-6 col-sm-4">
             <div class="kpi-box">
-              <div class="kval" style="color:#ef4444">-16.9%</div>
+              <div class="kval" style="color:#ef4444">-19.0%</div>
               <div class="klbl">Max Drawdown</div>
             </div>
           </div>
           <div class="col-6 col-sm-4">
             <div class="kpi-box">
-              <div class="kval" style="color:#ef4444">-0.1%</div>
+              <div class="kval" style="color:#ef4444">-3.5%</div>
               <div class="klbl">Alpha IFIX</div>
             </div>
           </div>
           <div class="col-6 col-sm-4">
             <div class="kpi-box">
-              <div class="kval">0.22</div>
+              <div class="kval">0.2</div>
               <div class="klbl">Sharpe Simples</div>
             </div>
           </div>
@@ -233,7 +233,7 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center">R$ 40.32</td>
           <td class="text-center fw-bold" style="color:#ef4444;font-size:1rem">-54.3%</td>
           <td class="text-center" style="color:#38bdf8">23.4%</td>
-          <td class="text-center" style="color:#38bdf8">0.38</td>
+          <td class="text-center" style="color:#38bdf8">0.37</td>
         </tr>
         <tr>
           <td class="text-center fw-bold" style="color:#38bdf8">3</td>
@@ -248,42 +248,42 @@ document.querySelectorAll('nav a').forEach(a => {
         <tr>
           <td class="text-center fw-bold" style="color:#38bdf8">4</td>
           <td class="fw-semibold">LIFE11</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2026-06</td>
-          <td class="text-center">R$ 7.08</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2026-05</td>
+          <td class="text-center">R$ 8.20</td>
           <td class="text-center">R$ 7.03</td>
-          <td class="text-center fw-bold" style="color:#ef4444;font-size:1rem">-0.7%</td>
+          <td class="text-center fw-bold" style="color:#ef4444;font-size:1rem">-14.3%</td>
           <td class="text-center" style="color:#38bdf8">20.3%</td>
-          <td class="text-center" style="color:#d29922">0.75</td>
+          <td class="text-center" style="color:#d29922">0.74</td>
         </tr>
         <tr>
           <td class="text-center fw-bold" style="color:#38bdf8">5</td>
           <td class="fw-semibold">OUJP11</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2026-09</td>
-          <td class="text-center">R$ 69.23</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2026-08</td>
+          <td class="text-center">R$ 69.60</td>
           <td class="text-center">R$ 65.75</td>
-          <td class="text-center fw-bold" style="color:#ef4444;font-size:1rem">-5.0%</td>
+          <td class="text-center fw-bold" style="color:#ef4444;font-size:1rem">-5.5%</td>
           <td class="text-center" style="color:#38bdf8">19.2%</td>
           <td class="text-center" style="color:#38bdf8">0.66</td>
         </tr>
         <tr>
           <td class="text-center fw-bold" style="color:#38bdf8">6</td>
-          <td class="fw-semibold">VGIA11</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2026-10</td>
-          <td class="text-center">R$ 8.50</td>
-          <td class="text-center">R$ 8.50</td>
-          <td class="text-center fw-bold" style="color:#38bdf8;font-size:1rem">+0.0%</td>
-          <td class="text-center" style="color:#38bdf8">19.1%</td>
-          <td class="text-center" style="color:#d29922">0.88</td>
+          <td class="fw-semibold">BTYU11</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2026-09</td>
+          <td class="text-center">R$ 600.00</td>
+          <td class="text-center">R$ 530.00</td>
+          <td class="text-center fw-bold" style="color:#ef4444;font-size:1rem">-11.7%</td>
+          <td class="text-center" style="color:#38bdf8">18.4%</td>
+          <td class="text-center" style="color:#d29922">0.75</td>
         </tr>
         <tr>
           <td class="text-center fw-bold" style="color:#38bdf8">7</td>
           <td class="fw-semibold">XPCA11</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2026-07</td>
-          <td class="text-center">R$ 7.70</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2026-06</td>
+          <td class="text-center">R$ 7.87</td>
           <td class="text-center">R$ 7.10</td>
-          <td class="text-center fw-bold" style="color:#ef4444;font-size:1rem">-7.8%</td>
+          <td class="text-center fw-bold" style="color:#ef4444;font-size:1rem">-9.8%</td>
           <td class="text-center" style="color:#38bdf8">18.0%</td>
-          <td class="text-center" style="color:#d29922">0.74</td>
+          <td class="text-center" style="color:#d29922">0.73</td>
         </tr>
         <tr>
           <td class="text-center fw-bold" style="color:#38bdf8">8</td>
@@ -308,12 +308,12 @@ document.querySelectorAll('nav a').forEach(a => {
         <tr>
           <td class="text-center fw-bold" style="color:#38bdf8">10</td>
           <td class="fw-semibold">FGAA11</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2026-07</td>
-          <td class="text-center">R$ 8.17</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2026-09</td>
+          <td class="text-center">R$ 8.07</td>
           <td class="text-center">R$ 7.74</td>
-          <td class="text-center fw-bold" style="color:#ef4444;font-size:1rem">-5.3%</td>
+          <td class="text-center fw-bold" style="color:#ef4444;font-size:1rem">-4.1%</td>
           <td class="text-center" style="color:#38bdf8">17.8%</td>
-          <td class="text-center" style="color:#d29922">0.82</td>
+          <td class="text-center" style="color:#d29922">0.83</td>
         </tr></tbody>
       </table>
     </div>
@@ -353,10 +353,10 @@ document.querySelectorAll('nav a').forEach(a => {
         <tr>
           <td class="fw-semibold">RBRP11</td>
           <td class="text-center text-secondary" style="font-size:.78rem">2023-01</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2024-06</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2024-04</td>
           <td class="text-center">R$ 48.11</td>
-          <td class="text-center">R$ 58.48</td>
-          <td class="text-center fw-bold" style="color:#38bdf8">▲ +21.6%</td>
+          <td class="text-center">R$ 61.00</td>
+          <td class="text-center fw-bold" style="color:#38bdf8">▲ +26.8%</td>
         </tr>
         <tr>
           <td class="fw-semibold">JSAF11</td>
@@ -365,14 +365,6 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center">R$ 6.58</td>
           <td class="text-center">R$ 7.98</td>
           <td class="text-center fw-bold" style="color:#38bdf8">▲ +21.3%</td>
-        </tr>
-        <tr>
-          <td class="fw-semibold">AAZQ11</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2024-12</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2025-11</td>
-          <td class="text-center">R$ 6.86</td>
-          <td class="text-center">R$ 8.15</td>
-          <td class="text-center fw-bold" style="color:#38bdf8">▲ +18.8%</td>
         </tr>
         <tr>
           <td class="fw-semibold">PQDP11</td>
@@ -423,6 +415,14 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#38bdf8">▲ +14.4%</td>
         </tr>
         <tr>
+          <td class="fw-semibold">AAZQ11</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2024-12</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2025-07</td>
+          <td class="text-center">R$ 6.86</td>
+          <td class="text-center">R$ 7.80</td>
+          <td class="text-center fw-bold" style="color:#38bdf8">▲ +13.7%</td>
+        </tr>
+        <tr>
           <td class="fw-semibold">XPCA11</td>
           <td class="text-center text-secondary" style="font-size:.78rem">2024-12</td>
           <td class="text-center text-secondary" style="font-size:.78rem">2025-01</td>
@@ -463,14 +463,6 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#38bdf8">▲ +9.0%</td>
         </tr>
         <tr>
-          <td class="fw-semibold">JSAF11</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2025-08</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2026-01</td>
-          <td class="text-center">R$ 7.41</td>
-          <td class="text-center">R$ 8.08</td>
-          <td class="text-center fw-bold" style="color:#38bdf8">▲ +9.0%</td>
-        </tr>
-        <tr>
           <td class="fw-semibold">RZAG11</td>
           <td class="text-center text-secondary" style="font-size:.78rem">2024-12</td>
           <td class="text-center text-secondary" style="font-size:.78rem">2025-03</td>
@@ -503,20 +495,20 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#38bdf8">▲ +7.3%</td>
         </tr>
         <tr>
+          <td class="fw-semibold">PCIP11</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2025-09</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2026-01</td>
+          <td class="text-center">R$ 82.78</td>
+          <td class="text-center">R$ 88.71</td>
+          <td class="text-center fw-bold" style="color:#38bdf8">▲ +7.2%</td>
+        </tr>
+        <tr>
           <td class="fw-semibold">AAZQ11</td>
           <td class="text-center text-secondary" style="font-size:.78rem">2024-06</td>
           <td class="text-center text-secondary" style="font-size:.78rem">2024-07</td>
           <td class="text-center">R$ 7.47</td>
           <td class="text-center">R$ 7.98</td>
           <td class="text-center fw-bold" style="color:#38bdf8">▲ +6.8%</td>
-        </tr>
-        <tr>
-          <td class="fw-semibold">RZAG11</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2024-06</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2024-08</td>
-          <td class="text-center">R$ 8.50</td>
-          <td class="text-center">R$ 8.99</td>
-          <td class="text-center fw-bold" style="color:#38bdf8">▲ +5.8%</td>
         </tr>
         <tr>
           <td class="fw-semibold">VGIA11</td>
@@ -527,12 +519,36 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#38bdf8">▲ +5.8%</td>
         </tr>
         <tr>
+          <td class="fw-semibold">JSAF11</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2025-10</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2025-12</td>
+          <td class="text-center">R$ 7.39</td>
+          <td class="text-center">R$ 7.77</td>
+          <td class="text-center fw-bold" style="color:#38bdf8">▲ +5.1%</td>
+        </tr>
+        <tr>
           <td class="fw-semibold">MCRE11</td>
           <td class="text-center text-secondary" style="font-size:.78rem">2025-11</td>
           <td class="text-center text-secondary" style="font-size:.78rem">2025-12</td>
           <td class="text-center">R$ 8.75</td>
           <td class="text-center">R$ 9.20</td>
           <td class="text-center fw-bold" style="color:#38bdf8">▲ +5.1%</td>
+        </tr>
+        <tr>
+          <td class="fw-semibold">XPCA11</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2025-12</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2026-02</td>
+          <td class="text-center">R$ 8.45</td>
+          <td class="text-center">R$ 8.88</td>
+          <td class="text-center fw-bold" style="color:#38bdf8">▲ +5.1%</td>
+        </tr>
+        <tr>
+          <td class="fw-semibold">HSAF11</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2026-01</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2026-02</td>
+          <td class="text-center">R$ 79.50</td>
+          <td class="text-center">R$ 83.43</td>
+          <td class="text-center fw-bold" style="color:#38bdf8">▲ +4.9%</td>
         </tr>
         <tr>
           <td class="fw-semibold">VGIP11</td>
@@ -548,6 +564,14 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center text-secondary" style="font-size:.78rem">2023-05</td>
           <td class="text-center">R$ 9.44</td>
           <td class="text-center">R$ 9.87</td>
+          <td class="text-center fw-bold" style="color:#38bdf8">▲ +4.6%</td>
+        </tr>
+        <tr>
+          <td class="fw-semibold">LIFE11</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2025-08</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2026-01</td>
+          <td class="text-center">R$ 8.55</td>
+          <td class="text-center">R$ 8.94</td>
           <td class="text-center fw-bold" style="color:#38bdf8">▲ +4.6%</td>
         </tr>
         <tr>
@@ -567,12 +591,28 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#38bdf8">▲ +4.2%</td>
         </tr>
         <tr>
-          <td class="fw-semibold">XPCA11</td>
+          <td class="fw-semibold">RZAG11</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2024-04</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2024-08</td>
+          <td class="text-center">R$ 8.66</td>
+          <td class="text-center">R$ 8.99</td>
+          <td class="text-center fw-bold" style="color:#38bdf8">▲ +3.8%</td>
+        </tr>
+        <tr>
+          <td class="fw-semibold">AAZQ11</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2025-08</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2025-10</td>
+          <td class="text-center">R$ 7.52</td>
+          <td class="text-center">R$ 7.79</td>
+          <td class="text-center fw-bold" style="color:#38bdf8">▲ +3.6%</td>
+        </tr>
+        <tr>
+          <td class="fw-semibold">PORD11</td>
           <td class="text-center text-secondary" style="font-size:.78rem">2026-01</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2026-02</td>
-          <td class="text-center">R$ 8.61</td>
-          <td class="text-center">R$ 8.88</td>
-          <td class="text-center fw-bold" style="color:#38bdf8">▲ +3.1%</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2026-06</td>
+          <td class="text-center">R$ 8.21</td>
+          <td class="text-center">R$ 8.45</td>
+          <td class="text-center fw-bold" style="color:#38bdf8">▲ +2.9%</td>
         </tr>
         <tr>
           <td class="fw-semibold">HABT11</td>
@@ -623,11 +663,11 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#38bdf8">▲ +2.1%</td>
         </tr>
         <tr>
-          <td class="fw-semibold">FGAA11</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2024-06</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2024-07</td>
-          <td class="text-center">R$ 8.46</td>
-          <td class="text-center">R$ 8.64</td>
+          <td class="fw-semibold">OUJP11</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2026-02</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2026-05</td>
+          <td class="text-center">R$ 86.41</td>
+          <td class="text-center">R$ 88.22</td>
           <td class="text-center fw-bold" style="color:#38bdf8">▲ +2.1%</td>
         </tr>
         <tr>
@@ -645,22 +685,6 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center">R$ 47.50</td>
           <td class="text-center">R$ 48.37</td>
           <td class="text-center fw-bold" style="color:#38bdf8">▲ +1.8%</td>
-        </tr>
-        <tr>
-          <td class="fw-semibold">XPCI11</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2023-01</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2023-02</td>
-          <td class="text-center">R$ 78.71</td>
-          <td class="text-center">R$ 79.85</td>
-          <td class="text-center fw-bold" style="color:#38bdf8">▲ +1.4%</td>
-        </tr>
-        <tr>
-          <td class="fw-semibold">LIFE11</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2025-09</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2025-12</td>
-          <td class="text-center">R$ 8.43</td>
-          <td class="text-center">R$ 8.53</td>
-          <td class="text-center fw-bold" style="color:#38bdf8">▲ +1.2%</td>
         </tr>
         <tr>
           <td class="fw-semibold">BTCI11</td>
@@ -687,52 +711,20 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#38bdf8">▼ -0.0%</td>
         </tr>
         <tr>
-          <td class="fw-semibold">PORD11</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2026-02</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2026-06</td>
-          <td class="text-center">R$ 8.45</td>
-          <td class="text-center">R$ 8.45</td>
-          <td class="text-center fw-bold" style="color:#38bdf8">▼ +0.0%</td>
-        </tr>
-        <tr>
-          <td class="fw-semibold">OBAL11</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2025-12</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2026-10</td>
-          <td class="text-center">R$ 1095.00</td>
-          <td class="text-center">R$ 1095.00</td>
-          <td class="text-center fw-bold" style="color:#38bdf8">▼ +0.0%</td>
-        </tr>
-        <tr>
-          <td class="fw-semibold">BPML11</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2024-08</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2024-09</td>
-          <td class="text-center">R$ 88.78</td>
-          <td class="text-center">R$ 88.10</td>
-          <td class="text-center fw-bold" style="color:#ef4444">▼ -0.8%</td>
+          <td class="fw-semibold">XPSF11</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2025-05</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2025-08</td>
+          <td class="text-center">R$ 6.31</td>
+          <td class="text-center">R$ 6.07</td>
+          <td class="text-center fw-bold" style="color:#ef4444">▼ -3.8%</td>
         </tr>
         <tr>
           <td class="fw-semibold">VRTM11</td>
           <td class="text-center text-secondary" style="font-size:.78rem">2025-03</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2026-07</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2026-09</td>
           <td class="text-center">R$ 7.05</td>
-          <td class="text-center">R$ 6.91</td>
-          <td class="text-center fw-bold" style="color:#ef4444">▼ -2.0%</td>
-        </tr>
-        <tr>
-          <td class="fw-semibold">XPSF11</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2025-05</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2025-07</td>
-          <td class="text-center">R$ 6.31</td>
-          <td class="text-center">R$ 6.08</td>
-          <td class="text-center fw-bold" style="color:#ef4444">▼ -3.6%</td>
-        </tr>
-        <tr>
-          <td class="fw-semibold">TOPP11</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2025-11</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2026-07</td>
-          <td class="text-center">R$ 70.02</td>
-          <td class="text-center">R$ 67.39</td>
-          <td class="text-center fw-bold" style="color:#ef4444">▼ -3.8%</td>
+          <td class="text-center">R$ 6.77</td>
+          <td class="text-center fw-bold" style="color:#ef4444">▼ -4.0%</td>
         </tr>
         <tr>
           <td class="fw-semibold">TRBL11</td>
@@ -749,6 +741,22 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center">R$ 68.71</td>
           <td class="text-center">R$ 65.09</td>
           <td class="text-center fw-bold" style="color:#ef4444">▼ -5.3%</td>
+        </tr>
+        <tr>
+          <td class="fw-semibold">AIEC11</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2023-01</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2023-02</td>
+          <td class="text-center">R$ 66.35</td>
+          <td class="text-center">R$ 62.64</td>
+          <td class="text-center fw-bold" style="color:#ef4444">▼ -5.6%</td>
+        </tr>
+        <tr>
+          <td class="fw-semibold">BPML11</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2024-08</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2024-10</td>
+          <td class="text-center">R$ 88.78</td>
+          <td class="text-center">R$ 82.89</td>
+          <td class="text-center fw-bold" style="color:#ef4444">▼ -6.6%</td>
         </tr>
         <tr>
           <td class="fw-semibold">RBRF11</td>
@@ -791,6 +799,14 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#ef4444">▼ -25.8%</td>
         </tr>
         <tr>
+          <td class="fw-semibold">BBIG11</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2026-02</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2026-08</td>
+          <td class="text-center">R$ 7.48</td>
+          <td class="text-center">R$ 4.88</td>
+          <td class="text-center fw-bold" style="color:#ef4444">▼ -34.8%</td>
+        </tr>
+        <tr>
           <td class="fw-semibold">AAZQ11</td>
           <td class="text-center text-secondary" style="font-size:.78rem">2024-09</td>
           <td class="text-center text-secondary" style="font-size:.78rem">2024-11</td>
@@ -823,14 +839,6 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#8b949e">▼ —</td>
         </tr>
         <tr>
-          <td class="fw-semibold">FGAA11</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2024-09</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2024-11</td>
-          <td class="text-center">R$ 8.48</td>
-          <td class="text-center">R$ 0.00</td>
-          <td class="text-center fw-bold" style="color:#8b949e">▼ —</td>
-        </tr>
-        <tr>
           <td class="fw-semibold">GTWR11</td>
           <td class="text-center text-secondary" style="font-size:.78rem">2023-03</td>
           <td class="text-center text-secondary" style="font-size:.78rem">2024-11</td>
@@ -848,9 +856,9 @@ document.querySelectorAll('nav a').forEach(a => {
         </tr>
         <tr>
           <td class="fw-semibold">OUJP11</td>
-          <td class="text-center text-secondary" style="font-size:.78rem">2024-07</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2024-06</td>
           <td class="text-center text-secondary" style="font-size:.78rem">2024-11</td>
-          <td class="text-center">R$ 80.63</td>
+          <td class="text-center">R$ 84.30</td>
           <td class="text-center">R$ 0.00</td>
           <td class="text-center fw-bold" style="color:#8b949e">▼ —</td>
         </tr>
@@ -859,6 +867,14 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center text-secondary" style="font-size:.78rem">2024-10</td>
           <td class="text-center text-secondary" style="font-size:.78rem">2024-11</td>
           <td class="text-center">R$ 7.26</td>
+          <td class="text-center">R$ 0.00</td>
+          <td class="text-center fw-bold" style="color:#8b949e">▼ —</td>
+        </tr>
+        <tr>
+          <td class="fw-semibold">RZAG11</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2024-10</td>
+          <td class="text-center text-secondary" style="font-size:.78rem">2024-11</td>
+          <td class="text-center">R$ 8.27</td>
           <td class="text-center">R$ 0.00</td>
           <td class="text-center fw-bold" style="color:#8b949e">▼ —</td>
         </tr>
@@ -892,18 +908,18 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center" style="color:#38bdf8">+0.3%</td>
           <td class="text-center" style="color:#8b949e">—</td>
           <td class="text-center text-secondary">100.0</td>
-          <td style="color:#7dd3fc;font-size:.78rem">BRCR11, FAED11, GTWR11, HGFF11, HSML11, RBRL11, RBRP11, RBRR11, RBVA11, XPCI11</td>
+          <td style="color:#7dd3fc;font-size:.78rem">AIEC11, BRCR11, FAED11, GTWR11, HGFF11, HSML11, RBRL11, RBRP11, RBRR11, RBVA11</td>
           <td style="color:#fca5a5;font-size:.78rem">—</td>
-          <td class="text-secondary" style="font-size:.75rem;max-width:180px">BRCR11, FAED11, GTWR11, HGFF11, HSML11…</td>
+          <td class="text-secondary" style="font-size:.75rem;max-width:180px">AIEC11, BRCR11, FAED11, GTWR11, HGFF11…</td>
         </tr>
         <tr>
           <td class="text-center fw-semibold">2023-02</td>
-          <td class="text-center fw-bold" style="color:#38bdf8">+0.3%</td>
+          <td class="text-center fw-bold" style="color:#ef4444">-0.3%</td>
           <td class="text-center" style="color:#ef4444">-2.7%</td>
-          <td class="text-center" style="color:#38bdf8">+3.0%</td>
-          <td class="text-center text-secondary">100.3</td>
+          <td class="text-center" style="color:#38bdf8">+2.4%</td>
+          <td class="text-center text-secondary">99.7</td>
           <td style="color:#7dd3fc;font-size:.78rem">BTCI11, HCTR11, HFOF11</td>
-          <td style="color:#fca5a5;font-size:.78rem">GTWR11, RBRR11, XPCI11</td>
+          <td style="color:#fca5a5;font-size:.78rem">AIEC11, GTWR11, RBRR11</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">BRCR11, BTCI11, FAED11, HCTR11, HFOF11…</td>
         </tr>
         <tr>
@@ -911,7 +927,7 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#38bdf8">+3.3%</td>
           <td class="text-center" style="color:#38bdf8">+4.9%</td>
           <td class="text-center" style="color:#ef4444">-1.5%</td>
-          <td class="text-center text-secondary">103.6</td>
+          <td class="text-center text-secondary">103.0</td>
           <td style="color:#7dd3fc;font-size:.78rem">GTWR11, PORD11, VGIP11</td>
           <td style="color:#fca5a5;font-size:.78rem">BRCR11, BTCI11, FAED11</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">GTWR11, HCTR11, HFOF11, HGFF11, HSML11…</td>
@@ -921,7 +937,7 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#38bdf8">+8.9%</td>
           <td class="text-center" style="color:#38bdf8">+6.2%</td>
           <td class="text-center" style="color:#38bdf8">+2.7%</td>
-          <td class="text-center text-secondary">112.9</td>
+          <td class="text-center text-secondary">112.2</td>
           <td style="color:#7dd3fc;font-size:.78rem">AIEC11, FAED11, PQDP11</td>
           <td style="color:#fca5a5;font-size:.78rem">HFOF11, HGFF11, VGIP11</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">AIEC11, FAED11, GTWR11, HCTR11, HSML11…</td>
@@ -931,7 +947,7 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#38bdf8">+7.3%</td>
           <td class="text-center" style="color:#38bdf8">+3.7%</td>
           <td class="text-center" style="color:#38bdf8">+3.6%</td>
-          <td class="text-center text-secondary">121.2</td>
+          <td class="text-center text-secondary">120.4</td>
           <td style="color:#7dd3fc;font-size:.78rem">BRCR11, RBRF11, VERE11</td>
           <td style="color:#fca5a5;font-size:.78rem">PORD11, RBRL11, RBVA11</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">AIEC11, BRCR11, FAED11, GTWR11, HCTR11…</td>
@@ -941,7 +957,7 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#38bdf8">+3.6%</td>
           <td class="text-center" style="color:#38bdf8">+1.3%</td>
           <td class="text-center" style="color:#38bdf8">+2.3%</td>
-          <td class="text-center text-secondary">125.6</td>
+          <td class="text-center text-secondary">124.8</td>
           <td style="color:#7dd3fc;font-size:.78rem">HOFC11, JSRE11, RCRB11</td>
           <td style="color:#fca5a5;font-size:.78rem">AIEC11, HSML11, RBRF11</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">BRCR11, FAED11, GTWR11, HCTR11, HOFC11…</td>
@@ -951,7 +967,7 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#ef4444">-3.5%</td>
           <td class="text-center" style="color:#38bdf8">+0.9%</td>
           <td class="text-center" style="color:#ef4444">-4.4%</td>
-          <td class="text-center text-secondary">121.2</td>
+          <td class="text-center text-secondary">120.4</td>
           <td style="color:#7dd3fc;font-size:.78rem">—</td>
           <td style="color:#fca5a5;font-size:.78rem">—</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">BRCR11, FAED11, GTWR11, HCTR11, HOFC11…</td>
@@ -961,7 +977,7 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#ef4444">-5.1%</td>
           <td class="text-center" style="color:#38bdf8">+0.0%</td>
           <td class="text-center" style="color:#ef4444">-5.1%</td>
-          <td class="text-center text-secondary">115.0</td>
+          <td class="text-center text-secondary">114.3</td>
           <td style="color:#7dd3fc;font-size:.78rem">—</td>
           <td style="color:#fca5a5;font-size:.78rem">—</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">BRCR11, FAED11, GTWR11, HCTR11, HOFC11…</td>
@@ -971,7 +987,7 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#ef4444">-0.8%</td>
           <td class="text-center" style="color:#ef4444">-1.4%</td>
           <td class="text-center" style="color:#38bdf8">+0.6%</td>
-          <td class="text-center text-secondary">114.0</td>
+          <td class="text-center text-secondary">113.3</td>
           <td style="color:#7dd3fc;font-size:.78rem">—</td>
           <td style="color:#fca5a5;font-size:.78rem">—</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">BRCR11, FAED11, GTWR11, HCTR11, HOFC11…</td>
@@ -981,7 +997,7 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#38bdf8">+1.4%</td>
           <td class="text-center" style="color:#38bdf8">+0.3%</td>
           <td class="text-center" style="color:#38bdf8">+1.1%</td>
-          <td class="text-center text-secondary">115.6</td>
+          <td class="text-center text-secondary">114.9</td>
           <td style="color:#7dd3fc;font-size:.78rem">—</td>
           <td style="color:#fca5a5;font-size:.78rem">—</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">BRCR11, FAED11, GTWR11, HCTR11, HOFC11…</td>
@@ -991,7 +1007,7 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#38bdf8">+3.6%</td>
           <td class="text-center" style="color:#38bdf8">+4.2%</td>
           <td class="text-center" style="color:#ef4444">-0.7%</td>
-          <td class="text-center text-secondary">119.8</td>
+          <td class="text-center text-secondary">119.0</td>
           <td style="color:#7dd3fc;font-size:.78rem">—</td>
           <td style="color:#fca5a5;font-size:.78rem">—</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">BRCR11, FAED11, GTWR11, HCTR11, HOFC11…</td>
@@ -1001,7 +1017,7 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#38bdf8">+0.8%</td>
           <td class="text-center" style="color:#38bdf8">+0.5%</td>
           <td class="text-center" style="color:#38bdf8">+0.3%</td>
-          <td class="text-center text-secondary">120.8</td>
+          <td class="text-center text-secondary">120.0</td>
           <td style="color:#7dd3fc;font-size:.78rem">—</td>
           <td style="color:#fca5a5;font-size:.78rem">—</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">BRCR11, FAED11, GTWR11, HCTR11, HOFC11…</td>
@@ -1011,7 +1027,7 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#ef4444">-1.1%</td>
           <td class="text-center" style="color:#38bdf8">+0.8%</td>
           <td class="text-center" style="color:#ef4444">-1.9%</td>
-          <td class="text-center text-secondary">119.5</td>
+          <td class="text-center text-secondary">118.7</td>
           <td style="color:#7dd3fc;font-size:.78rem">—</td>
           <td style="color:#fca5a5;font-size:.78rem">—</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">BRCR11, FAED11, GTWR11, HCTR11, HOFC11…</td>
@@ -1021,7 +1037,7 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#38bdf8">+2.6%</td>
           <td class="text-center" style="color:#38bdf8">+1.3%</td>
           <td class="text-center" style="color:#38bdf8">+1.4%</td>
-          <td class="text-center text-secondary">122.6</td>
+          <td class="text-center text-secondary">121.8</td>
           <td style="color:#7dd3fc;font-size:.78rem">VGIA11</td>
           <td style="color:#fca5a5;font-size:.78rem">RCRB11</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">BRCR11, FAED11, GTWR11, HCTR11, HOFC11…</td>
@@ -1031,7 +1047,7 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#ef4444">-0.1%</td>
           <td class="text-center" style="color:#ef4444">-0.6%</td>
           <td class="text-center" style="color:#38bdf8">+0.5%</td>
-          <td class="text-center text-secondary">122.5</td>
+          <td class="text-center text-secondary">121.8</td>
           <td style="color:#7dd3fc;font-size:.78rem">—</td>
           <td style="color:#fca5a5;font-size:.78rem">—</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">BRCR11, FAED11, GTWR11, HCTR11, HOFC11…</td>
@@ -1041,39 +1057,39 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#ef4444">-0.7%</td>
           <td class="text-center" style="color:#ef4444">-0.2%</td>
           <td class="text-center" style="color:#ef4444">-0.6%</td>
-          <td class="text-center text-secondary">121.6</td>
-          <td style="color:#7dd3fc;font-size:.78rem">XPCA11</td>
-          <td style="color:#fca5a5;font-size:.78rem">HOFC11</td>
+          <td class="text-center text-secondary">120.9</td>
+          <td style="color:#7dd3fc;font-size:.78rem">RZAG11, XPCA11</td>
+          <td style="color:#fca5a5;font-size:.78rem">HOFC11, RBRP11</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">BRCR11, FAED11, GTWR11, HCTR11, JSRE11…</td>
         </tr>
         <tr>
           <td class="text-center fw-semibold">2024-05</td>
-          <td class="text-center fw-bold" style="color:#ef4444">-2.6%</td>
+          <td class="text-center fw-bold" style="color:#ef4444">-2.2%</td>
           <td class="text-center" style="color:#ef4444">-1.1%</td>
-          <td class="text-center" style="color:#ef4444">-1.5%</td>
-          <td class="text-center text-secondary">118.5</td>
+          <td class="text-center" style="color:#ef4444">-1.1%</td>
+          <td class="text-center text-secondary">118.2</td>
           <td style="color:#7dd3fc;font-size:.78rem">—</td>
           <td style="color:#fca5a5;font-size:.78rem">—</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">BRCR11, FAED11, GTWR11, HCTR11, JSRE11…</td>
         </tr>
         <tr>
           <td class="text-center fw-semibold">2024-06</td>
-          <td class="text-center fw-bold" style="color:#38bdf8">+1.2%</td>
+          <td class="text-center fw-bold" style="color:#38bdf8">+1.5%</td>
           <td class="text-center" style="color:#38bdf8">+0.4%</td>
-          <td class="text-center" style="color:#38bdf8">+0.8%</td>
-          <td class="text-center text-secondary">119.9</td>
-          <td style="color:#7dd3fc;font-size:.78rem">AAZQ11, FGAA11, RZAG11</td>
-          <td style="color:#fca5a5;font-size:.78rem">JSRE11, RBRP11, VERE11</td>
-          <td class="text-secondary" style="font-size:.75rem;max-width:180px">AAZQ11, BRCR11, FAED11, FGAA11, GTWR11…</td>
+          <td class="text-center" style="color:#38bdf8">+1.1%</td>
+          <td class="text-center text-secondary">120.1</td>
+          <td style="color:#7dd3fc;font-size:.78rem">AAZQ11, OUJP11</td>
+          <td style="color:#fca5a5;font-size:.78rem">JSRE11, VERE11</td>
+          <td class="text-secondary" style="font-size:.75rem;max-width:180px">AAZQ11, BRCR11, FAED11, GTWR11, HCTR11…</td>
         </tr>
         <tr>
           <td class="text-center fw-semibold">2024-07</td>
-          <td class="text-center fw-bold" style="color:#38bdf8">+4.0%</td>
+          <td class="text-center fw-bold" style="color:#38bdf8">+3.8%</td>
           <td class="text-center" style="color:#38bdf8">+0.8%</td>
-          <td class="text-center" style="color:#38bdf8">+3.3%</td>
-          <td class="text-center text-secondary">124.8</td>
-          <td style="color:#7dd3fc;font-size:.78rem">AIEC11, OUJP11</td>
-          <td style="color:#fca5a5;font-size:.78rem">AAZQ11, FGAA11</td>
+          <td class="text-center" style="color:#38bdf8">+3.0%</td>
+          <td class="text-center text-secondary">124.6</td>
+          <td style="color:#7dd3fc;font-size:.78rem">AIEC11</td>
+          <td style="color:#fca5a5;font-size:.78rem">AAZQ11</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">AIEC11, BRCR11, FAED11, GTWR11, HCTR11…</td>
         </tr>
         <tr>
@@ -1081,7 +1097,7 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#ef4444">-2.4%</td>
           <td class="text-center" style="color:#ef4444">-2.7%</td>
           <td class="text-center" style="color:#38bdf8">+0.3%</td>
-          <td class="text-center text-secondary">121.8</td>
+          <td class="text-center text-secondary">121.7</td>
           <td style="color:#7dd3fc;font-size:.78rem">BPML11, BROF11, RBRF11</td>
           <td style="color:#fca5a5;font-size:.78rem">RZAG11, VGIA11, XPCA11</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">AIEC11, BPML11, BRCR11, BROF11, FAED11…</td>
@@ -1091,27 +1107,27 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#ef4444">-2.9%</td>
           <td class="text-center" style="color:#ef4444">-2.7%</td>
           <td class="text-center" style="color:#ef4444">-0.1%</td>
-          <td class="text-center text-secondary">118.3</td>
-          <td style="color:#7dd3fc;font-size:.78rem">AAZQ11, FGAA11</td>
-          <td style="color:#fca5a5;font-size:.78rem">BPML11, RBRF11</td>
-          <td class="text-secondary" style="font-size:.75rem;max-width:180px">AAZQ11, AIEC11, BRCR11, BROF11, FAED11…</td>
+          <td class="text-center text-secondary">118.2</td>
+          <td style="color:#7dd3fc;font-size:.78rem">AAZQ11</td>
+          <td style="color:#fca5a5;font-size:.78rem">RBRF11</td>
+          <td class="text-secondary" style="font-size:.75rem;max-width:180px">AAZQ11, AIEC11, BPML11, BRCR11, BROF11…</td>
         </tr>
         <tr>
           <td class="text-center fw-semibold">2024-10</td>
           <td class="text-center fw-bold" style="color:#8b949e">—</td>
           <td class="text-center" style="color:#8b949e">—</td>
           <td class="text-center" style="color:#8b949e">—</td>
-          <td class="text-center text-secondary">118.3</td>
-          <td style="color:#7dd3fc;font-size:.78rem">EGAF11, RURA11, XPCA11</td>
-          <td style="color:#fca5a5;font-size:.78rem">BRCR11, BROF11, PQDP11</td>
-          <td class="text-secondary" style="font-size:.75rem;max-width:180px">AAZQ11, AIEC11, EGAF11, FAED11, FGAA11…</td>
+          <td class="text-center text-secondary">118.2</td>
+          <td style="color:#7dd3fc;font-size:.78rem">EGAF11, RURA11, RZAG11, XPCA11</td>
+          <td style="color:#fca5a5;font-size:.78rem">BPML11, BRCR11, BROF11, PQDP11</td>
+          <td class="text-secondary" style="font-size:.75rem;max-width:180px">AAZQ11, AIEC11, EGAF11, FAED11, GTWR11…</td>
         </tr>
         <tr>
           <td class="text-center fw-semibold">2024-12</td>
           <td class="text-center fw-bold" style="color:#8b949e">—</td>
           <td class="text-center" style="color:#ef4444">-3.0%</td>
           <td class="text-center" style="color:#8b949e">—</td>
-          <td class="text-center text-secondary">118.3</td>
+          <td class="text-center text-secondary">118.2</td>
           <td style="color:#7dd3fc;font-size:.78rem">AAZQ11, BPML11, EGAF11, FGAA11, HCTR11, KORE11, RZAG11, TGAR11, VGIA11, XPCA11</td>
           <td style="color:#fca5a5;font-size:.78rem">—</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">AAZQ11, BPML11, EGAF11, FGAA11, HCTR11…</td>
@@ -1121,7 +1137,7 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#38bdf8">+2.2%</td>
           <td class="text-center" style="color:#38bdf8">+2.9%</td>
           <td class="text-center" style="color:#ef4444">-0.7%</td>
-          <td class="text-center text-secondary">120.9</td>
+          <td class="text-center text-secondary">120.7</td>
           <td style="color:#7dd3fc;font-size:.78rem">JSAF11</td>
           <td style="color:#fca5a5;font-size:.78rem">XPCA11</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">AAZQ11, BPML11, EGAF11, FGAA11, HCTR11…</td>
@@ -1131,7 +1147,7 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#38bdf8">+9.7%</td>
           <td class="text-center" style="color:#38bdf8">+5.9%</td>
           <td class="text-center" style="color:#38bdf8">+3.8%</td>
-          <td class="text-center text-secondary">132.6</td>
+          <td class="text-center text-secondary">132.4</td>
           <td style="color:#7dd3fc;font-size:.78rem">—</td>
           <td style="color:#fca5a5;font-size:.78rem">—</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">AAZQ11, BPML11, EGAF11, FGAA11, HCTR11…</td>
@@ -1141,7 +1157,7 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#38bdf8">+2.1%</td>
           <td class="text-center" style="color:#38bdf8">+3.3%</td>
           <td class="text-center" style="color:#ef4444">-1.2%</td>
-          <td class="text-center text-secondary">135.5</td>
+          <td class="text-center text-secondary">135.3</td>
           <td style="color:#7dd3fc;font-size:.78rem">AIEC11, BRCR11, HABT11, VRTM11</td>
           <td style="color:#fca5a5;font-size:.78rem">EGAF11, FGAA11, RZAG11, VGIA11</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">AAZQ11, AIEC11, BPML11, BRCR11, HABT11…</td>
@@ -1151,7 +1167,7 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#38bdf8">+4.2%</td>
           <td class="text-center" style="color:#38bdf8">+1.0%</td>
           <td class="text-center" style="color:#38bdf8">+3.2%</td>
-          <td class="text-center text-secondary">141.2</td>
+          <td class="text-center text-secondary">140.9</td>
           <td style="color:#7dd3fc;font-size:.78rem">FAED11</td>
           <td style="color:#fca5a5;font-size:.78rem">JSAF11</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">AAZQ11, AIEC11, BPML11, BRCR11, FAED11…</td>
@@ -1161,7 +1177,7 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#ef4444">-0.7%</td>
           <td class="text-center" style="color:#38bdf8">+0.7%</td>
           <td class="text-center" style="color:#ef4444">-1.4%</td>
-          <td class="text-center text-secondary">140.2</td>
+          <td class="text-center text-secondary">139.9</td>
           <td style="color:#7dd3fc;font-size:.78rem">TRBL11, XPSF11</td>
           <td style="color:#fca5a5;font-size:.78rem">AIEC11, HABT11</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">AAZQ11, BPML11, BRCR11, FAED11, HCTR11…</td>
@@ -1171,7 +1187,7 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#ef4444">-2.4%</td>
           <td class="text-center" style="color:#ef4444">-1.4%</td>
           <td class="text-center" style="color:#ef4444">-1.0%</td>
-          <td class="text-center text-secondary">136.8</td>
+          <td class="text-center text-secondary">136.6</td>
           <td style="color:#7dd3fc;font-size:.78rem">—</td>
           <td style="color:#fca5a5;font-size:.78rem">—</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">AAZQ11, BPML11, BRCR11, FAED11, HCTR11…</td>
@@ -1181,160 +1197,160 @@ document.querySelectorAll('nav a').forEach(a => {
           <td class="text-center fw-bold" style="color:#38bdf8">+2.0%</td>
           <td class="text-center" style="color:#38bdf8">+1.1%</td>
           <td class="text-center" style="color:#38bdf8">+0.9%</td>
-          <td class="text-center text-secondary">139.6</td>
+          <td class="text-center text-secondary">139.3</td>
           <td style="color:#7dd3fc;font-size:.78rem">HABT11</td>
-          <td style="color:#fca5a5;font-size:.78rem">XPSF11</td>
-          <td class="text-secondary" style="font-size:.75rem;max-width:180px">AAZQ11, BPML11, BRCR11, FAED11, HABT11…</td>
+          <td style="color:#fca5a5;font-size:.78rem">AAZQ11</td>
+          <td class="text-secondary" style="font-size:.75rem;max-width:180px">BPML11, BRCR11, FAED11, HABT11, HCTR11…</td>
         </tr>
         <tr>
           <td class="text-center fw-semibold">2025-08</td>
-          <td class="text-center fw-bold" style="color:#38bdf8">+3.7%</td>
+          <td class="text-center fw-bold" style="color:#38bdf8">+3.9%</td>
           <td class="text-center" style="color:#38bdf8">+3.4%</td>
-          <td class="text-center" style="color:#38bdf8">+0.3%</td>
+          <td class="text-center" style="color:#38bdf8">+0.5%</td>
           <td class="text-center text-secondary">144.7</td>
-          <td style="color:#7dd3fc;font-size:.78rem">JSAF11</td>
-          <td style="color:#fca5a5;font-size:.78rem">TRBL11</td>
+          <td style="color:#7dd3fc;font-size:.78rem">AAZQ11, LIFE11</td>
+          <td style="color:#fca5a5;font-size:.78rem">TRBL11, XPSF11</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">AAZQ11, BPML11, BRCR11, FAED11, HABT11…</td>
         </tr>
         <tr>
           <td class="text-center fw-semibold">2025-09</td>
-          <td class="text-center fw-bold" style="color:#ef4444">-1.1%</td>
+          <td class="text-center fw-bold" style="color:#ef4444">-0.9%</td>
           <td class="text-center" style="color:#38bdf8">+0.2%</td>
-          <td class="text-center" style="color:#ef4444">-1.3%</td>
-          <td class="text-center text-secondary">143.2</td>
-          <td style="color:#7dd3fc;font-size:.78rem">LIFE11, TJKB11</td>
+          <td class="text-center" style="color:#ef4444">-1.2%</td>
+          <td class="text-center text-secondary">143.4</td>
+          <td style="color:#7dd3fc;font-size:.78rem">PCIP11, TJKB11</td>
           <td style="color:#fca5a5;font-size:.78rem">BRCR11, FAED11</td>
-          <td class="text-secondary" style="font-size:.75rem;max-width:180px">AAZQ11, BPML11, HABT11, HCTR11, JSAF11…</td>
+          <td class="text-secondary" style="font-size:.75rem;max-width:180px">AAZQ11, BPML11, HABT11, HCTR11, KORE11…</td>
         </tr>
         <tr>
           <td class="text-center fw-semibold">2025-10</td>
-          <td class="text-center fw-bold" style="color:#38bdf8">+0.9%</td>
+          <td class="text-center fw-bold" style="color:#38bdf8">+1.0%</td>
           <td class="text-center" style="color:#38bdf8">+1.6%</td>
           <td class="text-center" style="color:#ef4444">-0.6%</td>
-          <td class="text-center text-secondary">144.5</td>
-          <td style="color:#7dd3fc;font-size:.78rem">—</td>
-          <td style="color:#fca5a5;font-size:.78rem">—</td>
-          <td class="text-secondary" style="font-size:.75rem;max-width:180px">AAZQ11, BPML11, HABT11, HCTR11, JSAF11…</td>
+          <td class="text-center text-secondary">144.8</td>
+          <td style="color:#7dd3fc;font-size:.78rem">JSAF11</td>
+          <td style="color:#fca5a5;font-size:.78rem">AAZQ11</td>
+          <td class="text-secondary" style="font-size:.75rem;max-width:180px">BPML11, HABT11, HCTR11, JSAF11, KORE11…</td>
         </tr>
         <tr>
           <td class="text-center fw-semibold">2025-11</td>
-          <td class="text-center fw-bold" style="color:#38bdf8">+6.7%</td>
+          <td class="text-center fw-bold" style="color:#38bdf8">+6.1%</td>
           <td class="text-center" style="color:#38bdf8">+3.0%</td>
-          <td class="text-center" style="color:#38bdf8">+3.7%</td>
-          <td class="text-center text-secondary">154.2</td>
-          <td style="color:#7dd3fc;font-size:.78rem">MCRE11, TOPP11</td>
-          <td style="color:#fca5a5;font-size:.78rem">AAZQ11, TJKB11</td>
+          <td class="text-center" style="color:#38bdf8">+3.1%</td>
+          <td class="text-center text-secondary">153.7</td>
+          <td style="color:#7dd3fc;font-size:.78rem">MCRE11</td>
+          <td style="color:#fca5a5;font-size:.78rem">TJKB11</td>
           <td class="text-secondary" style="font-size:.75rem;max-width:180px">BPML11, HABT11, HCTR11, JSAF11, KORE11…</td>
         </tr>
         <tr>
           <td class="text-center fw-semibold">2025-12</td>
-          <td class="text-center fw-bold" style="color:#38bdf8">+2.9%</td>
+          <td class="text-center fw-bold" style="color:#38bdf8">+3.5%</td>
           <td class="text-center" style="color:#38bdf8">+2.1%</td>
-          <td class="text-center" style="color:#38bdf8">+0.8%</td>
-          <td class="text-center text-secondary">158.7</td>
-          <td style="color:#7dd3fc;font-size:.78rem">OBAL11, TJKB11</td>
-          <td style="color:#fca5a5;font-size:.78rem">LIFE11, MCRE11</td>
-          <td class="text-secondary" style="font-size:.75rem;max-width:180px">BPML11, HABT11, HCTR11, JSAF11, KORE11…</td>
+          <td class="text-center" style="color:#38bdf8">+1.4%</td>
+          <td class="text-center text-secondary">159.0</td>
+          <td style="color:#7dd3fc;font-size:.78rem">TJKB11, XPCA11</td>
+          <td style="color:#fca5a5;font-size:.78rem">JSAF11, MCRE11</td>
+          <td class="text-secondary" style="font-size:.75rem;max-width:180px">BPML11, HABT11, HCTR11, KORE11, LIFE11…</td>
         </tr>
         <tr>
           <td class="text-center fw-semibold">2026-01</td>
-          <td class="text-center fw-bold" style="color:#38bdf8">+1.9%</td>
+          <td class="text-center fw-bold" style="color:#38bdf8">+1.8%</td>
           <td class="text-center" style="color:#38bdf8">+1.2%</td>
-          <td class="text-center" style="color:#38bdf8">+0.8%</td>
-          <td class="text-center text-secondary">161.8</td>
-          <td style="color:#7dd3fc;font-size:.78rem">IRIM11, XPCA11</td>
-          <td style="color:#fca5a5;font-size:.78rem">JSAF11, TJKB11</td>
-          <td class="text-secondary" style="font-size:.75rem;max-width:180px">BPML11, HABT11, HCTR11, IRIM11, KORE11…</td>
+          <td class="text-center" style="color:#38bdf8">+0.7%</td>
+          <td class="text-center text-secondary">161.9</td>
+          <td style="color:#7dd3fc;font-size:.78rem">HSAF11, IRIM11, PORD11</td>
+          <td style="color:#fca5a5;font-size:.78rem">LIFE11, PCIP11, TJKB11</td>
+          <td class="text-secondary" style="font-size:.75rem;max-width:180px">BPML11, HABT11, HCTR11, HSAF11, IRIM11…</td>
         </tr>
         <tr>
           <td class="text-center fw-semibold">2026-02</td>
-          <td class="text-center fw-bold" style="color:#ef4444">-2.3%</td>
+          <td class="text-center fw-bold" style="color:#ef4444">-1.9%</td>
           <td class="text-center" style="color:#ef4444">-1.3%</td>
-          <td class="text-center" style="color:#ef4444">-1.0%</td>
-          <td class="text-center text-secondary">158.1</td>
-          <td style="color:#7dd3fc;font-size:.78rem">PORD11</td>
-          <td style="color:#fca5a5;font-size:.78rem">XPCA11</td>
-          <td class="text-secondary" style="font-size:.75rem;max-width:180px">BPML11, HABT11, HCTR11, IRIM11, KORE11…</td>
+          <td class="text-center" style="color:#ef4444">-0.6%</td>
+          <td class="text-center text-secondary">158.8</td>
+          <td style="color:#7dd3fc;font-size:.78rem">BBIG11, OUJP11</td>
+          <td style="color:#fca5a5;font-size:.78rem">HSAF11, XPCA11</td>
+          <td class="text-secondary" style="font-size:.75rem;max-width:180px">BBIG11, BPML11, HABT11, HCTR11, IRIM11…</td>
         </tr>
         <tr>
           <td class="text-center fw-semibold">2026-03</td>
-          <td class="text-center fw-bold" style="color:#ef4444">-0.9%</td>
+          <td class="text-center fw-bold" style="color:#38bdf8">+-0.0%</td>
           <td class="text-center" style="color:#38bdf8">+2.0%</td>
-          <td class="text-center" style="color:#ef4444">-2.9%</td>
-          <td class="text-center text-secondary">156.7</td>
+          <td class="text-center" style="color:#ef4444">-2.0%</td>
+          <td class="text-center text-secondary">158.8</td>
           <td style="color:#7dd3fc;font-size:.78rem">—</td>
           <td style="color:#fca5a5;font-size:.78rem">—</td>
-          <td class="text-secondary" style="font-size:.75rem;max-width:180px">BPML11, HABT11, HCTR11, IRIM11, KORE11…</td>
+          <td class="text-secondary" style="font-size:.75rem;max-width:180px">BBIG11, BPML11, HABT11, HCTR11, IRIM11…</td>
         </tr>
         <tr>
           <td class="text-center fw-semibold">2026-04</td>
-          <td class="text-center fw-bold" style="color:#ef4444">-3.7%</td>
+          <td class="text-center fw-bold" style="color:#ef4444">-3.1%</td>
           <td class="text-center" style="color:#ef4444">-1.4%</td>
-          <td class="text-center" style="color:#ef4444">-2.3%</td>
-          <td class="text-center text-secondary">150.9</td>
+          <td class="text-center" style="color:#ef4444">-1.7%</td>
+          <td class="text-center text-secondary">153.9</td>
           <td style="color:#7dd3fc;font-size:.78rem">—</td>
           <td style="color:#fca5a5;font-size:.78rem">—</td>
-          <td class="text-secondary" style="font-size:.75rem;max-width:180px">BPML11, HABT11, HCTR11, IRIM11, KORE11…</td>
+          <td class="text-secondary" style="font-size:.75rem;max-width:180px">BBIG11, BPML11, HABT11, HCTR11, IRIM11…</td>
         </tr>
         <tr>
           <td class="text-center fw-semibold">2026-05</td>
-          <td class="text-center fw-bold" style="color:#ef4444">-1.5%</td>
+          <td class="text-center fw-bold" style="color:#ef4444">-3.4%</td>
           <td class="text-center" style="color:#ef4444">-1.1%</td>
-          <td class="text-center" style="color:#ef4444">-0.4%</td>
+          <td class="text-center" style="color:#ef4444">-2.3%</td>
           <td class="text-center text-secondary">148.6</td>
-          <td style="color:#7dd3fc;font-size:.78rem">—</td>
-          <td style="color:#fca5a5;font-size:.78rem">—</td>
-          <td class="text-secondary" style="font-size:.75rem;max-width:180px">BPML11, HABT11, HCTR11, IRIM11, KORE11…</td>
+          <td style="color:#7dd3fc;font-size:.78rem">LIFE11</td>
+          <td style="color:#fca5a5;font-size:.78rem">OUJP11</td>
+          <td class="text-secondary" style="font-size:.75rem;max-width:180px">BBIG11, BPML11, HABT11, HCTR11, IRIM11…</td>
         </tr>
         <tr>
           <td class="text-center fw-semibold">2026-06</td>
-          <td class="text-center fw-bold" style="color:#38bdf8">+1.9%</td>
+          <td class="text-center fw-bold" style="color:#ef4444">-0.7%</td>
           <td class="text-center" style="color:#ef4444">-0.5%</td>
-          <td class="text-center" style="color:#38bdf8">+2.4%</td>
-          <td class="text-center text-secondary">151.4</td>
-          <td style="color:#7dd3fc;font-size:.78rem">LIFE11</td>
+          <td class="text-center" style="color:#ef4444">-0.2%</td>
+          <td class="text-center text-secondary">147.6</td>
+          <td style="color:#7dd3fc;font-size:.78rem">XPCA11</td>
           <td style="color:#fca5a5;font-size:.78rem">PORD11</td>
-          <td class="text-secondary" style="font-size:.75rem;max-width:180px">BPML11, HABT11, HCTR11, IRIM11, KORE11…</td>
+          <td class="text-secondary" style="font-size:.75rem;max-width:180px">BBIG11, BPML11, HABT11, HCTR11, IRIM11…</td>
         </tr>
         <tr>
           <td class="text-center fw-semibold">2026-07</td>
-          <td class="text-center fw-bold" style="color:#ef4444">-3.7%</td>
+          <td class="text-center fw-bold" style="color:#ef4444">-4.4%</td>
           <td class="text-center" style="color:#ef4444">-0.9%</td>
-          <td class="text-center" style="color:#ef4444">-2.8%</td>
-          <td class="text-center text-secondary">145.8</td>
-          <td style="color:#7dd3fc;font-size:.78rem">EGAF11, FGAA11, VGIA11, XPCA11</td>
-          <td style="color:#fca5a5;font-size:.78rem">BPML11, IRIM11, TOPP11, VRTM11</td>
-          <td class="text-secondary" style="font-size:.75rem;max-width:180px">EGAF11, FGAA11, HABT11, HCTR11, KORE11…</td>
+          <td class="text-center" style="color:#ef4444">-3.5%</td>
+          <td class="text-center text-secondary">141.2</td>
+          <td style="color:#7dd3fc;font-size:.78rem">EGAF11, VGIA11</td>
+          <td style="color:#fca5a5;font-size:.78rem">BPML11, IRIM11</td>
+          <td class="text-secondary" style="font-size:.75rem;max-width:180px">BBIG11, EGAF11, HABT11, HCTR11, KORE11…</td>
         </tr>
         <tr>
           <td class="text-center fw-semibold">2026-08</td>
-          <td class="text-center fw-bold" style="color:#ef4444">-0.2%</td>
+          <td class="text-center fw-bold" style="color:#38bdf8">+0.8%</td>
           <td class="text-center" style="color:#ef4444">-0.9%</td>
-          <td class="text-center" style="color:#38bdf8">+0.7%</td>
-          <td class="text-center text-secondary">145.4</td>
-          <td style="color:#7dd3fc;font-size:.78rem">—</td>
-          <td style="color:#fca5a5;font-size:.78rem">—</td>
-          <td class="text-secondary" style="font-size:.75rem;max-width:180px">EGAF11, FGAA11, HABT11, HCTR11, KORE11…</td>
+          <td class="text-center" style="color:#38bdf8">+1.8%</td>
+          <td class="text-center text-secondary">142.4</td>
+          <td style="color:#7dd3fc;font-size:.78rem">OUJP11</td>
+          <td style="color:#fca5a5;font-size:.78rem">BBIG11</td>
+          <td class="text-secondary" style="font-size:.75rem;max-width:180px">EGAF11, HABT11, HCTR11, KORE11, LIFE11…</td>
         </tr>
         <tr>
           <td class="text-center fw-semibold">2026-09</td>
-          <td class="text-center fw-bold" style="color:#ef4444">-2.8%</td>
+          <td class="text-center fw-bold" style="color:#ef4444">-3.2%</td>
           <td class="text-center" style="color:#ef4444">-2.6%</td>
-          <td class="text-center" style="color:#ef4444">-0.3%</td>
-          <td class="text-center text-secondary">141.3</td>
-          <td style="color:#7dd3fc;font-size:.78rem">MCRE11, OUJP11</td>
-          <td style="color:#fca5a5;font-size:.78rem">KORE11, VGIA11</td>
-          <td class="text-secondary" style="font-size:.75rem;max-width:180px">EGAF11, FGAA11, HABT11, HCTR11, LIFE11…</td>
+          <td class="text-center" style="color:#ef4444">-0.7%</td>
+          <td class="text-center text-secondary">137.8</td>
+          <td style="color:#7dd3fc;font-size:.78rem">BTYU11, FGAA11, MCRE11</td>
+          <td style="color:#fca5a5;font-size:.78rem">KORE11, VGIA11, VRTM11</td>
+          <td class="text-secondary" style="font-size:.75rem;max-width:180px">BTYU11, EGAF11, FGAA11, HABT11, HCTR11…</td>
         </tr>
         <tr>
           <td class="text-center fw-semibold">2026-10</td>
           <td class="text-center fw-bold" style="color:#ef4444">-4.8%</td>
           <td class="text-center" style="color:#38bdf8">+1.2%</td>
           <td class="text-center" style="color:#ef4444">-6.0%</td>
-          <td class="text-center text-secondary">134.5</td>
-          <td style="color:#7dd3fc;font-size:.78rem">VGIA11</td>
-          <td style="color:#fca5a5;font-size:.78rem">OBAL11</td>
-          <td class="text-secondary" style="font-size:.75rem;max-width:180px">EGAF11, FGAA11, HABT11, HCTR11, LIFE11…</td>
+          <td class="text-center text-secondary">131.1</td>
+          <td style="color:#7dd3fc;font-size:.78rem">—</td>
+          <td style="color:#fca5a5;font-size:.78rem">—</td>
+          <td class="text-secondary" style="font-size:.75rem;max-width:180px">BTYU11, EGAF11, FGAA11, HABT11, HCTR11…</td>
         </tr></tbody>
       </table>
     </div>
@@ -1342,15 +1358,15 @@ document.querySelectorAll('nav a').forEach(a => {
 
 </div>
 
-<footer>Backtest FII DY Limpo · 08/12/2026 00:10 · Não é recomendação de investimento · Survivorship bias presente</footer>
+<footer>Backtest FII DY Limpo · 15/12/2026 08:07 · Não é recomendação de investimento · Survivorship bias presente</footer>
 
 <script>
 const labels = ["2023-01", "2023-02", "2023-03", "2023-04", "2023-05", "2023-06", "2023-07", "2023-08", "2023-09", "2023-10", "2023-11", "2023-12", "2024-01", "2024-02", "2024-03", "2024-04", "2024-05", "2024-06", "2024-07", "2024-08", "2024-09", "2024-10", "2024-12", "2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10"];
-const fiiValues = [100.0, 100.28, 103.63, 112.89, 121.19, 125.56, 121.19, 115.03, 114.05, 115.64, 119.77, 120.76, 119.45, 122.58, 122.52, 121.63, 118.52, 119.94, 124.78, 121.85, 118.32, 118.32, 118.32, 120.89, 132.62, 135.46, 141.15, 140.15, 136.78, 139.56, 144.72, 143.21, 144.54, 154.24, 158.72, 161.82, 158.05, 156.66, 150.9, 148.64, 151.4, 145.78, 145.44, 141.32, 134.49];
+const fiiValues = [100.0, 99.66, 102.99, 112.19, 120.44, 124.78, 120.44, 114.31, 113.34, 114.92, 119.02, 120.01, 118.71, 121.81, 121.76, 120.87, 118.25, 120.06, 124.6, 121.67, 118.15, 118.15, 118.15, 120.71, 132.43, 135.27, 140.94, 139.94, 136.58, 139.35, 144.73, 143.36, 144.76, 153.65, 159.0, 161.89, 158.81, 158.81, 153.91, 148.62, 147.62, 141.17, 142.36, 137.77, 131.1];
 const ifixValues = [100.0, 97.29, 102.01, 108.35, 112.37, 113.88, 114.89, 114.89, 113.27, 113.58, 118.4, 119.01, 120.01, 121.53, 120.82, 120.61, 119.31, 119.81, 120.72, 117.51, 114.29, 114.29, 110.9, 114.09, 120.79, 124.8, 126.03, 126.97, 125.21, 126.65, 130.97, 131.29, 133.35, 137.36, 140.25, 141.88, 140.03, 142.81, 140.86, 139.31, 138.58, 137.35, 136.11, 132.61, 134.16];
 const cdiValues = [101.12, 102.05, 103.24, 104.19, 105.36, 106.49, 107.63, 108.85, 109.91, 111.01, 112.03, 113.03, 114.12, 115.04, 115.99, 117.02, 118.0, 118.93, 120.01, 121.05, 122.07, 123.21, 124.35, 125.61, 126.85, 128.07, 129.43, 130.9, 132.34, 134.04, 135.59, 137.25, 139.0, 140.46, 142.18, 143.82, 145.26, 147.02, 148.62, 150.21, 151.9, 153.75, 155.43, 157.1, 158.78];
-const monthlyRets = [0, 0.28, 3.34, 8.93, 7.35, 3.61, -3.48, -5.08, -0.85, 1.4, 3.57, 0.83, -1.08, 2.62, -0.05, -0.72, -2.56, 1.2, 4.04, -2.35, -2.89, 0, 0, 2.17, 9.71, 2.14, 4.2, -0.71, -2.41, 2.03, 3.7, -1.05, 0.93, 6.72, 2.9, 1.95, -2.33, -0.88, -3.68, -1.5, 1.85, -3.71, -0.23, -2.83, -4.84];
-const barColors = ["rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(239,68,68,.85)", "rgba(239,68,68,.85)", "rgba(239,68,68,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(239,68,68,.85)", "rgba(56,189,248,.85)", "rgba(239,68,68,.85)", "rgba(239,68,68,.85)", "rgba(239,68,68,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(239,68,68,.85)", "rgba(239,68,68,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(239,68,68,.85)", "rgba(239,68,68,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(239,68,68,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(239,68,68,.85)", "rgba(239,68,68,.85)", "rgba(239,68,68,.85)", "rgba(239,68,68,.85)", "rgba(56,189,248,.85)", "rgba(239,68,68,.85)", "rgba(239,68,68,.85)", "rgba(239,68,68,.85)", "rgba(239,68,68,.85)"];
+const monthlyRets = [0, -0.34, 3.34, 8.93, 7.35, 3.61, -3.48, -5.08, -0.85, 1.4, 3.57, 0.83, -1.08, 2.62, -0.05, -0.72, -2.17, 1.53, 3.78, -2.35, -2.89, 0, 0, 2.17, 9.71, 2.14, 4.2, -0.71, -2.41, 2.03, 3.86, -0.95, 0.98, 6.14, 3.48, 1.82, -1.9, -0.0, -3.08, -3.44, -0.68, -4.37, 0.85, -3.23, -4.84];
+const barColors = ["rgba(56,189,248,.85)", "rgba(239,68,68,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(239,68,68,.85)", "rgba(239,68,68,.85)", "rgba(239,68,68,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(239,68,68,.85)", "rgba(56,189,248,.85)", "rgba(239,68,68,.85)", "rgba(239,68,68,.85)", "rgba(239,68,68,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(239,68,68,.85)", "rgba(239,68,68,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(239,68,68,.85)", "rgba(239,68,68,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(239,68,68,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(56,189,248,.85)", "rgba(239,68,68,.85)", "rgba(56,189,248,.85)", "rgba(239,68,68,.85)", "rgba(239,68,68,.85)", "rgba(239,68,68,.85)", "rgba(239,68,68,.85)", "rgba(56,189,248,.85)", "rgba(239,68,68,.85)", "rgba(239,68,68,.85)"];
 
 new Chart(document.getElementById('chartEquity'), {
   type: 'line',
@@ -1416,7 +1432,7 @@ new Chart(document.getElementById('chartMonthly'), {
   }
 });
 
-const dyMedioVals = [0.96, 0.92, 0.95, 0.98, 0.85, 1.07, 0.76, 0.66, 0.74, 0.77, 0.91, 0.82, 0.76, 0.94, 0.91, 0.97, 0.99, 1.23, 1.11, 1.04, 1.12, 1.16, 1.56, 1.45, 1.52, 1.27, 1.23, 1.26, 1.37, 1.38, 1.27, 1.3, 1.33, 1.32, 2.0, 1.09, 1.08, 1.09, 1.16, 1.23, 2.06, 1.39, 1.4, 1.5, 1.63];
+const dyMedioVals = [0.86, 0.92, 0.95, 0.98, 0.85, 1.07, 0.76, 0.66, 0.74, 0.77, 0.91, 0.82, 0.76, 0.94, 0.91, 0.99, 1.01, 1.21, 1.11, 1.04, 1.12, 1.16, 1.56, 1.45, 1.52, 1.27, 1.23, 1.26, 1.37, 1.36, 1.3, 1.32, 1.29, 1.3, 1.31, 1.11, 1.08, 1.1, 1.16, 1.23, 1.28, 1.3, 1.43, 1.43, 1.65];
 const ifixDyVals  = [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null];
 if (document.getElementById('chartDY')) {
   new Chart(document.getElementById('chartDY'), {
@@ -1456,5 +1472,5 @@ if (document.getElementById('chartDY')) {
   });
 }
 </script>
-<div style="position:fixed;bottom:12px;right:16px;background:#1a1a2e;color:#888;font-size:11px;padding:4px 10px;border-radius:6px;border:1px solid #333;font-family:monospace;z-index:9999">Atualizado em 08/12/2026 00:10 UTC</div></body>
+<div style="position:fixed;bottom:12px;right:16px;background:#1a1a2e;color:#888;font-size:11px;padding:4px 10px;border-radius:6px;border:1px solid #333;font-family:monospace;z-index:9999">Atualizado em 15/12/2026 08:07 UTC</div></body>
 </html>
